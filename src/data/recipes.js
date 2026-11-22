@@ -1658,7 +1658,7 @@ export const recipes = [
   {
     id: 33,
     name: 'דייסת סולת',
-    image: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=600&h=400&fit=crop',
+    image: '/דייסת סולת.jpg',
     time: 7,
     tcm: {
       nature: 'ניטרלי',
