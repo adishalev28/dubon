@@ -1676,10 +1676,10 @@ export const recipes = [
     category: 'בוקר',
     meal: 'breakfast',
     tags: ['ידידותי לילדים', 'אוכל נוחות', 'מהיר'],
-    calories: 140,
-    protein: 6,
+    calories: 200,
+    protein: 8,
     fat: 4,
-    description: 'דייסת סולת חלקה ומהירה - חצי מים, חצי חלב ושתי כפות סולת.',
+    description: 'דייסת סולת חלקה ומהירה - חצי מים, חצי חלב ו-4 כפות סולת.',
     ingredients: ['סולת', 'חלב', 'מים'],
     moods: ['אוכל נוחות'],
     servings: 'מנה אחת',
@@ -1688,7 +1688,7 @@ export const recipes = [
     detailedIngredients: [
       { name: 'מים', amount: '½ כוס', note: '' },
       { name: 'חלב', amount: '½ כוס', note: '' },
-      { name: 'סולת', amount: '2 כפות', note: '' },
+      { name: 'סולת', amount: '4 כפות', note: '' },
     ],
     steps: [
       {
@@ -1697,7 +1697,7 @@ export const recipes = [
       },
       {
         title: 'הסולת',
-        text: 'מוסיפים 2 כפות סולת **כשהנוזלים עוד לא רותחים** - לא לחכות לרתיחה.',
+        text: 'מוסיפים 4 כפות סולת **כשהנוזלים עוד לא רותחים** - לא לחכות לרתיחה.',
       },
       {
         title: 'ערבוב',
