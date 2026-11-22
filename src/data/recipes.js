@@ -1655,6 +1655,57 @@ export const recipes = [
     ],
     proTip: 'הקרום הקריספי מגיע מהשכבה העליונה של **סוכר דמררה וקינמון** - לא לחסוך בה, היא צריכה לכסות את כל העוגה. מעדיפים בלי מייפל? אפשר **אבקת סוכר** או זיגוג, או פשוט להשאיר אותה כמו שהיא.',
   },
+  {
+    id: 33,
+    name: 'דייסת סולת',
+    image: 'https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=600&h=400&fit=crop',
+    time: 7,
+    tcm: {
+      nature: 'ניטרלי',
+      dominantFlavor: 'sweet',
+      flavors: ['sweet'],
+      organs: ['טחול', 'קיבה'],
+      season: 'חורף',
+      antidoteFor: 'deficiency',
+      moisture: 'moisturizing',
+      preparation: 'steamed',
+      clinicalFlags: ['deficiency'],
+      caution: ['damp'],
+    },
+    difficulty: 'קל',
+    category: 'בוקר',
+    meal: 'breakfast',
+    tags: ['ידידותי לילדים', 'אוכל נוחות', 'מהיר'],
+    calories: 140,
+    protein: 6,
+    fat: 4,
+    description: 'דייסת סולת חלקה ומהירה - חצי מים, חצי חלב ושתי כפות סולת.',
+    ingredients: ['סולת', 'חלב', 'מים'],
+    moods: ['אוכל נוחות'],
+    servings: 'מנה אחת',
+    baseServings: 1,
+    intro: 'דייסה פשוטה של כמה דקות. כל הסוד הוא בתזמון: מכניסים את הסולת כשהנוזלים עוד לא רותחים, ומערבבים בלי הפסקה - ככה יוצאת דייסה חלקה בלי גושים.',
+    detailedIngredients: [
+      { name: 'מים', amount: '½ כוס', note: '' },
+      { name: 'חלב', amount: '½ כוס', note: '' },
+      { name: 'סולת', amount: '2 כפות', note: '' },
+    ],
+    steps: [
+      {
+        title: 'הנוזלים',
+        text: 'מכניסים לסיר קטן ½ כוס מים ו-½ כוס חלב, ומחממים על אש בינונית.',
+      },
+      {
+        title: 'הסולת',
+        text: 'מוסיפים 2 כפות סולת **כשהנוזלים עוד לא רותחים** - לא לחכות לרתיחה.',
+      },
+      {
+        title: 'ערבוב',
+        text: 'מערבבים **כל הזמן**, עד שהדייסה מסמיכה, כדי ש**לא יהיו גושים**.',
+      },
+    ],
+    proTip: 'אם הסולת נכנסת לנוזל שכבר רותח, היא **מתגבשת מיד**. נוזל חמים וערבוב בלי הפסקה - זה כל ההבדל.',
+  },
 ]
 
 export const mealCategories = [
