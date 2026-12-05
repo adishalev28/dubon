@@ -2349,5 +2349,526 @@
       }
     ],
     "proTip": "Soup \"lacks flavor\"? **Salt first, then acid, and if too sour - sweetness.** Sour, sweet and salty balance each other. Want a thicker soup? Mash a cup of the potatoes in the pot."
+  },
+  "27": {
+    "name": "Japanese Soufflé Pancakes",
+    "difficulty": "Medium",
+    "category": "Breakfast",
+    "tags": [
+      "Kid friendly"
+    ],
+    "moods": [
+      "Kid friendly"
+    ],
+    "description": "Tall, airy Japanese-style pancakes. Two tricks: the egg whites chill in the freezer before whipping, and the pancakes cook in steam under a lid.",
+    "intro": "These pancakes are several times taller than regular ones, because the batter is essentially a meringue. The whites are whipped separately to stiff peaks and gently folded in, and the cooking is done in steam under a lid instead of direct frying - that way they have time to rise before the bottom burns.",
+    "ingredients": [
+      "Eggs",
+      "Buttermilk",
+      "Vanilla extract",
+      "Flour",
+      "Baking powder",
+      "Sugar",
+      "Oil"
+    ],
+    "servings": "6 pancakes (2-3 servings)",
+    "detailedIngredients": [
+      {
+        "name": "Eggs",
+        "amount": "4",
+        "note": "Separate whites from yolks"
+      },
+      {
+        "name": "Buttermilk",
+        "amount": "45 ml",
+        "note": "Substitute: 45 ml milk with 1/2 tsp lemon juice, wait 5 minutes"
+      },
+      {
+        "name": "Vanilla extract",
+        "amount": "1 tsp",
+        "note": ""
+      },
+      {
+        "name": "Flour",
+        "amount": "60 g",
+        "note": ""
+      },
+      {
+        "name": "Baking powder",
+        "amount": "4 g",
+        "note": "1 level tsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": "50 g",
+        "note": "For whipping the whites, gradually"
+      },
+      {
+        "name": "Oil",
+        "amount": "2 tbsp",
+        "note": "For the pan"
+      },
+      {
+        "name": "Water",
+        "amount": "60 ml",
+        "note": "For steam - not for the batter"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Whites into the freezer",
+        "text": "Separate 4 eggs into two bowls. Put the bowl of whites in the freezer for **15 minutes**. **Very cold whites** whip into a more stable foam, and that is the whole difference between a tall pancake and one that collapses."
+      },
+      {
+        "title": "Yolk batter",
+        "text": "Meanwhile, add 45 ml buttermilk and 1 tsp vanilla extract to the 4 yolks. Whisk until the mixture is **slightly foamy and pale**."
+      },
+      {
+        "title": "The flour",
+        "text": "Add 60 g flour and 4 g baking powder. Whisk **only until the lumps disappear**. **Overmixing** develops gluten and the pancakes come out tough."
+      },
+      {
+        "title": "The meringue",
+        "text": "Take the whites out of the freezer and whip with a hand mixer. When they start to foam, add 50 g sugar **gradually** and increase the speed until **stiff peaks** - the foam stands in place when you lift the beaters."
+      },
+      {
+        "title": "Folding",
+        "text": "Heat a nonstick pan with 2 tbsp oil over **low heat**. Fold the meringue into the yolk batter **in three parts**, **with gentle bottom-to-top motions**. **Don't mix vigorously** - every air bubble that breaks is lost height."
+      },
+      {
+        "title": "Pouring and steaming",
+        "text": "Pour 3 tall mounds of batter into the pan, and add a little more batter to the center of each. Pour 60 ml water **around the edges of the pan**, between the mounds, and **cover immediately** with a lid. Cook **5 minutes on low heat**."
+      },
+      {
+        "title": "Flipping",
+        "text": "Flip **gently**, cover again and cook another **2-3 minutes**. **Serve immediately** - soufflé pancakes start to sink a few minutes after leaving the pan."
+      }
+    ],
+    "proTip": "**Low heat the whole way**. On medium heat the bottom browns before the center has time to rise, and the pancake stays runny inside. If you don't have a lid that fits the pan, cover with a baking pan or an upturned metal bowl."
+  },
+  "28": {
+    "name": "Cheese and Olive Muffins",
+    "difficulty": "Easy",
+    "category": "Breakfast",
+    "tags": [
+      "Quick",
+      "Kid friendly"
+    ],
+    "moods": [
+      "Quick",
+      "Comfort food"
+    ],
+    "description": "Savory cheese and olive muffins - one bowl, a short mix and about 20 minutes in the oven.",
+    "intro": "A savory muffin built on three cheeses: the cottage cheese keeps it moist, the yellow cheese melts into pockets and the Bulgarian cheese brings the salt. The olives add a slight sharpness. Everything is done in one bowl with no mixer, which makes it a good recipe for a busy morning or a light dinner.",
+    "ingredients": [
+      "Self-rising flour",
+      "Oil",
+      "Eggs",
+      "Cottage cheese 5%",
+      "Yellow cheese",
+      "Bulgarian cheese",
+      "Olives",
+      "Salt"
+    ],
+    "servings": "12 muffins",
+    "detailedIngredients": [
+      {
+        "name": "Self-rising flour",
+        "amount": "1 cup",
+        "note": "If you don't have any, 1 cup regular flour with 1 tsp baking powder"
+      },
+      {
+        "name": "Oil",
+        "amount": "1/2 cup",
+        "note": "Canola or olive"
+      },
+      {
+        "name": "Eggs",
+        "amount": "2",
+        "note": ""
+      },
+      {
+        "name": "Cottage cheese 5%",
+        "amount": "1 container",
+        "note": "250 g"
+      },
+      {
+        "name": "Yellow cheese",
+        "amount": "4 slices",
+        "note": "Chopped small - instead of grated"
+      },
+      {
+        "name": "Bulgarian cheese",
+        "amount": "1 tbsp cubes",
+        "note": "Salty, so go easy on the salt"
+      },
+      {
+        "name": "Olives",
+        "amount": "1 cup",
+        "note": "Chopped"
+      },
+      {
+        "name": "Salt",
+        "amount": "A little, to taste",
+        "note": "The cheeses and olives are already salty"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Preheat the oven",
+        "text": "Preheat the oven to **180°C** on the fan setting."
+      },
+      {
+        "title": "Mix in one bowl",
+        "text": "In a bowl, mix together 1 cup self-rising flour, 1/2 cup oil, 2 eggs, a container of 5% cottage cheese, 4 slices of yellow cheese chopped small, 1 tbsp cubes of Bulgarian cheese, 1 cup chopped olives and a little salt, until evenly combined."
+      },
+      {
+        "title": "Fill the pan",
+        "text": "Divide into a muffin pan, greased or lined with paper cups. Fill each cup about **three quarters** full, to leave room for rising."
+      },
+      {
+        "title": "Baking",
+        "text": "Bake **about 20 to 25 minutes**, depending on your oven, until nicely golden and set. A toothpick inserted in the center should **come out dry**."
+      }
+    ],
+    "proTip": "The Bulgarian cheese and olives bring most of the salt, so **taste the mixture before adding salt**. You can make them ahead and reheat in a toaster oven - in the microwave they soften and lose their crunch."
+  },
+  "29": {
+    "name": "Hungarian Beef Goulash",
+    "difficulty": "Medium",
+    "category": "Lunch",
+    "tags": [
+      "Comfort food"
+    ],
+    "moods": [
+      "Comfort food"
+    ],
+    "description": "A deep red beef stew with Hungarian paprika and caraway, with root vegetables that simmer for two to three hours until the meat falls apart.",
+    "intro": "Goulash is a stew of patience: the meat is seared, the onion picks up the browned bits from the bottom of the pot, and the paprika blooms in the oil before the liquid goes in. From there it's the work of low heat - two to three hours in which the meat softens and the root vegetables break down into a thick sauce.",
+    "ingredients": [
+      "Stewing beef",
+      "Onion",
+      "Garlic",
+      "Tomatoes",
+      "Potato",
+      "Red pepper",
+      "Carrot",
+      "Celery",
+      "Celery root",
+      "Parsley root",
+      "Tomato paste",
+      "Hungarian paprika",
+      "Smoked paprika",
+      "Caraway seeds",
+      "Bay leaves"
+    ],
+    "servings": "4-6 servings",
+    "detailedIngredients": [
+      {
+        "name": "Stewing beef",
+        "amount": "500-1000 g",
+        "note": "Neck or chuck, in large cubes"
+      },
+      {
+        "name": "Large onion",
+        "amount": "1",
+        "note": "Chopped"
+      },
+      {
+        "name": "Garlic",
+        "amount": "3 cloves",
+        "note": "Chopped"
+      },
+      {
+        "name": "Tomatoes",
+        "amount": "2",
+        "note": "Diced"
+      },
+      {
+        "name": "Potato",
+        "amount": "1",
+        "note": "Diced"
+      },
+      {
+        "name": "Red pepper",
+        "amount": "1",
+        "note": "In strips"
+      },
+      {
+        "name": "Carrot",
+        "amount": "1",
+        "note": "Sliced 1 cm thick"
+      },
+      {
+        "name": "Celery",
+        "amount": "2 stalks + 1 large celery root",
+        "note": "Root diced"
+      },
+      {
+        "name": "Parsley root",
+        "amount": "1",
+        "note": ""
+      },
+      {
+        "name": "Tomato paste",
+        "amount": "1 heaping tbsp",
+        "note": ""
+      },
+      {
+        "name": "Hungarian paprika",
+        "amount": "3 heaping tbsp",
+        "note": ""
+      },
+      {
+        "name": "Smoked paprika",
+        "amount": "1 tsp",
+        "note": ""
+      },
+      {
+        "name": "Caraway seeds",
+        "amount": "1 tsp",
+        "note": ""
+      },
+      {
+        "name": "Bay leaves",
+        "amount": "2",
+        "note": ""
+      },
+      {
+        "name": "Dried hot pepper",
+        "amount": "To taste",
+        "note": "Optional"
+      },
+      {
+        "name": "Flour",
+        "amount": "2-3 tbsp",
+        "note": "Dissolved in cold water, to thicken (optional)"
+      },
+      {
+        "name": "Oil and salt",
+        "amount": "A little",
+        "note": "For searing and seasoning"
+      },
+      {
+        "name": "Water",
+        "amount": "To cover",
+        "note": ""
+      },
+      {
+        "name": "── To serve ──",
+        "amount": "",
+        "note": ""
+      },
+      {
+        "name": "Chopped parsley and bread",
+        "amount": "",
+        "note": ""
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prep ahead",
+        "text": "Clean and cut all the vegetables **before turning on the heat**: 1 large onion chopped, 3 garlic cloves chopped, 2 tomatoes diced, 1 potato diced, 1 red pepper in strips, 1 carrot in 1 cm slices, 2 celery stalks and 1 large celery root diced, and 1 parsley root."
+      },
+      {
+        "title": "Searing the meat",
+        "text": "Heat a little oil in a pot and sear the meat (500-1000 g neck or chuck) **on all sides until browned**. Sear **in several batches**, not all at once - a crowded pot steams the meat instead of searing it. Remove and set aside."
+      },
+      {
+        "title": "Onion and browned bits",
+        "text": "Add the chopped onion to the same pot and fry **until golden**, **scraping the bottom of the pot** to release the browned bits from the meat - that is where the flavor is. If the pot dries out, add a little water."
+      },
+      {
+        "title": "Blooming the spices",
+        "text": "Add the 3 garlic cloves, 2 bay leaves, dried hot pepper to taste, 3 heaping tbsp Hungarian paprika, 1 tsp smoked paprika, 1 heaping tbsp tomato paste and 1 tsp caraway seeds. Fry briefly, **just until fragrant** - paprika **burns quickly** and turns bitter."
+      },
+      {
+        "title": "Bringing it together",
+        "text": "Add the rest of the vegetables, return the seared meat to the pot and season with a little salt. For a thick sauce, dissolve 2-3 tbsp flour in cold water and add it - **in cold water, not directly into the pot**, so no lumps form."
+      },
+      {
+        "title": "Long simmer",
+        "text": "Add water to cover, bring to a boil, lower the heat and simmer over **low-medium heat for 2-3 hours**, until the meat is **tender and falling apart**. Check occasionally that there is enough liquid."
+      },
+      {
+        "title": "Serving",
+        "text": "**Taste and adjust the seasoning**. Serve hot with chopped parsley on top and a slice of bread on the side."
+      }
+    ],
+    "proTip": "Goulash is **even better the next day** - the flavors come together and the fat hardens on top, so it's easy to remove before reheating. Worth cooking a double batch and freezing portions."
+  },
+  "30": {
+    "name": "Iraqi Tbit",
+    "difficulty": "Easy",
+    "category": "Lunch",
+    "tags": [
+      "Comfort food",
+      "Kid friendly"
+    ],
+    "moods": [
+      "Comfort food"
+    ],
+    "description": "An Iraqi overnight Shabbat stew of chicken, short ribs and Persian rice in tomato sauce and baharat, which goes into the oven in the evening and comes out in the morning tender and falling apart.",
+    "intro": "Tbit is the Shabbat stew of Iraqi Jews: chicken and rice cooked together a whole night at low heat, until the rice absorbs all the sauce and the chicken turns tender. This version adds short ribs, which enrich the sauce with fat and flavor. All the real work is a quarter hour of searing and frying onion - the oven does the rest.",
+    "ingredients": [
+      "Chicken drumsticks",
+      "Short ribs",
+      "Onion",
+      "Olive oil",
+      "Sweet red paprika",
+      "Baharat",
+      "Date syrup",
+      "Chicken stock powder",
+      "Crushed tomatoes",
+      "Persian rice",
+      "Salt"
+    ],
+    "servings": "6-8 servings",
+    "detailedIngredients": [
+      {
+        "name": "Olive oil or regular oil",
+        "amount": "8 tbsp",
+        "note": ""
+      },
+      {
+        "name": "Chicken drumsticks",
+        "amount": "1.2 kg",
+        "note": ""
+      },
+      {
+        "name": "Short ribs",
+        "amount": "600 g",
+        "note": "In pieces"
+      },
+      {
+        "name": "White onion",
+        "amount": "2",
+        "note": "Chopped"
+      },
+      {
+        "name": "Sweet red paprika",
+        "amount": "1 tbsp",
+        "note": ""
+      },
+      {
+        "name": "Baharat",
+        "amount": "1 tsp",
+        "note": ""
+      },
+      {
+        "name": "Date syrup",
+        "amount": "1 heaping tbsp",
+        "note": ""
+      },
+      {
+        "name": "Chicken stock powder",
+        "amount": "1 tbsp",
+        "note": "Reduced sodium is fine"
+      },
+      {
+        "name": "Salt",
+        "amount": "To taste",
+        "note": ""
+      },
+      {
+        "name": "Crushed tomatoes",
+        "amount": "1 can",
+        "note": ""
+      },
+      {
+        "name": "Persian rice",
+        "amount": "2 cups",
+        "note": "Rinsed"
+      },
+      {
+        "name": "Hot water",
+        "amount": "4-5 cups",
+        "note": "To cover"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Preheat the oven",
+        "text": "Preheat the oven to **110°C**. You need a cast iron pot of about 5 liters, **with a lid**, that fits in the oven."
+      },
+      {
+        "title": "Searing the meat",
+        "text": "Heat 8 tbsp olive oil in the pot. Sear 1.2 kg chicken drumsticks and 600 g short ribs on all sides **until nicely browned**, **in several batches** so as not to crowd the pot. Remove the meat to a bowl - and **keep the juices** that come out of it."
+      },
+      {
+        "title": "Caramelizing the onion",
+        "text": "In the same pot, fry 2 chopped white onions. Add a little salt and a little hot water, and **scrape the bottom of the pot** to release the browned bits from the meat. Continue until the onion is **well caramelized**."
+      },
+      {
+        "title": "Spices and rice",
+        "text": "Add 1 tbsp sweet red paprika, 1 tsp baharat, 1 heaping tbsp date syrup, 1 tbsp chicken stock powder and salt. Stir, and add a can of crushed tomatoes and 2 cups rinsed Persian rice."
+      },
+      {
+        "title": "Returning the meat",
+        "text": "Return the seared chicken and short ribs to the pot, together with **all the juices** that collected in the bowl - they are full of flavor. Add 4-5 cups hot water, **until everything is covered**."
+      },
+      {
+        "title": "Tasting",
+        "text": "Taste the liquid, and add a little more salt if needed. This is **the last chance to adjust the seasoning** - after this the pot is sealed for the night."
+      },
+      {
+        "title": "Overnight in the oven",
+        "text": "Close the pot with the lid and put it in the oven preheated to **110°C**, overnight or for **about 12 hours**."
+      }
+    ],
+    "proTip": "The lid **must seal tightly** - otherwise the rice dries out and burns on the bottom during the night. If the lid doesn't sit well, first cover with **aluminum foil** and only then put on the lid."
+  },
+  "33": {
+    "name": "Semolina Porridge",
+    "difficulty": "Easy",
+    "category": "Breakfast",
+    "tags": [
+      "Kid friendly",
+      "Comfort food",
+      "Quick"
+    ],
+    "moods": [
+      "Comfort food"
+    ],
+    "description": "A smooth, quick semolina porridge - half water, half milk and 4 tablespoons of semolina.",
+    "intro": "A simple porridge that takes a few minutes. The whole secret is timing: add the semolina while the liquid is not yet boiling, and stir nonstop - that way the porridge comes out smooth with no lumps.",
+    "ingredients": [
+      "Semolina",
+      "Milk",
+      "Water"
+    ],
+    "servings": "1 serving",
+    "detailedIngredients": [
+      {
+        "name": "Water",
+        "amount": "1/2 cup",
+        "note": ""
+      },
+      {
+        "name": "Milk",
+        "amount": "1/2 cup",
+        "note": ""
+      },
+      {
+        "name": "Semolina",
+        "amount": "4 tbsp",
+        "note": ""
+      }
+    ],
+    "steps": [
+      {
+        "title": "The liquid",
+        "text": "Put 1/2 cup water and 1/2 cup milk in a small pot and heat over medium heat."
+      },
+      {
+        "title": "The semolina",
+        "text": "Add 4 tbsp semolina **while the liquid is not yet boiling** - don't wait for it to boil."
+      },
+      {
+        "title": "Stirring",
+        "text": "Stir **constantly** until the porridge thickens, so that **no lumps form**."
+      }
+    ],
+    "proTip": "If the semolina goes into liquid that is already boiling, it **clumps immediately**. Warm liquid and nonstop stirring - that is the whole difference."
   }
 }
