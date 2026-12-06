@@ -1,4 +1,4 @@
-# CLAUDE.md — Dubon (דובון)
+# CLAUDE.md - Dubon (דובון)
 
 ## מה זה
 אפליקציית מתכונים ותזונה בעברית (RTL). חיפוש, פילטרים, קטגוריות, אונבורדינג קוויז. PWA, מובייל-first.
@@ -42,7 +42,7 @@ src/
 ## App Flow
 1. **Onboarding** (פעם אחת, `localStorage`): Welcome → Quiz (3 שאלות) → Results → Home
 2. **Home:** Hero, Search, MealCategories, QuickFilters, Recipes, BottomNav
-3. **Recipe:** `/recipe/:id` — וידאו, מרכיבים, שלבים עם כמויות inline, טיפים
+3. **Recipe:** `/recipe/:id` - וידאו, מרכיבים, שלבים עם כמויות inline, טיפים
 
 ## Recipe Data Structure
 ```js
@@ -58,5 +58,5 @@ src/
 - אין TypeScript
 - **כמויות מרכיבים משובצות בתוך שלבי ההכנה** (לא בנפרד)
 - Zustand keys ב-localStorage: prefix `nourish_`
-- תמונות Unsplash (דמו) — להחליף לפרודקשן
+- תמונות Unsplash (דמו) - להחליף לפרודקשן
 - ערכים תזונתיים = דמו בלבד
