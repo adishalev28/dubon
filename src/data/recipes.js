@@ -1960,7 +1960,7 @@ export const recipes = [
       { name: 'מלח', amount: '¼ כפית', note: '' },
       { name: 'פלפל שחור', amount: '¼ כפית', note: '' },
       { name: 'כורכום', amount: '½ כפית', note: '' },
-      { name: 'פפריקה מתוקה', amount: '½ כפית', note: 'בלי ביצה' },
+      { name: 'פפריקה מתוקה', amount: '½ כפית', note: '' },
       { name: '── לירקות ──', amount: '', note: '' },
       { name: 'תפוח אדמה', amount: '1 בינוני', note: 'פרוס דק' },
       { name: 'חציל', amount: '1-2', note: 'פרוסים דק' },
