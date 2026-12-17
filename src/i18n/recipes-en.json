@@ -2872,7 +2872,7 @@
     "proTip": "If the semolina goes into liquid that is already boiling, it **clumps immediately**. Warm liquid and nonstop stirring - that is the whole difference."
   },
   "37": {
-    "name": "Oven-Baked Mafrum in a Wonder Pot",
+    "name": "Potato and Eggplant Mafrum Spiral",
     "difficulty": "Medium",
     "category": "Lunch",
     "tags": [
@@ -2882,31 +2882,47 @@
     "moods": [
       "Comfort food"
     ],
-    "description": "Potato and eggplant sandwiches filled with spiced ground meat, baked in a sweet tomato sauce with date syrup and ras el hanout. Half quantity - 500 g meat.",
-    "intro": "Mafrum without frying: assemble the sandwiches, arrange them in a circle in a Wonder Pot and bake in tomato sauce. No egg in the meat - the soda and breadcrumbs keep it light and holding together.",
+    "description": "Potato and eggplant sandwiches with spiced meat patties, arranged in a spiral in a pot and baked in tomato sauce with date syrup. 500 g meat.",
+    "intro": "Mafrum without frying: assemble vegetable-and-patty sandwiches, arrange them in a spiral in a pot, pour sauce over and cook briefly on the stove before the oven. No egg in the meat - the soda and breadcrumbs keep it light and holding together.",
     "ingredients": [
       "Ground meat",
       "Potato",
       "Eggplant",
       "Onion",
-      "Parsley",
       "Cilantro",
+      "Parsley",
       "Garlic",
       "Breadcrumbs",
       "Soda water",
+      "Olive oil",
+      "Paprika",
+      "Turmeric",
+      "Cumin",
       "Baharat",
       "Cinnamon",
-      "Turmeric",
-      "Sweet paprika",
-      "Tomato sauce",
+      "Tomato paste",
+      "Crushed tomatoes",
       "Date syrup",
-      "Ras el hanout",
-      "Oil",
       "Salt",
       "Black pepper"
     ],
     "servings": "3-4 servings",
     "detailedIngredients": [
+      {
+        "name": "── For the vegetables ──",
+        "amount": "",
+        "note": ""
+      },
+      {
+        "name": "Potato",
+        "amount": "2-3",
+        "note": "Peeled, thinly sliced"
+      },
+      {
+        "name": "Eggplant",
+        "amount": "1-2",
+        "note": "Thinly sliced"
+      },
       {
         "name": "── For the meat ──",
         "amount": "",
@@ -2915,27 +2931,7 @@
       {
         "name": "Ground meat",
         "amount": "500 g",
-        "note": ""
-      },
-      {
-        "name": "Onion",
-        "amount": "½",
-        "note": "Chopped"
-      },
-      {
-        "name": "Parsley",
-        "amount": "¼ bunch",
-        "note": "Chopped"
-      },
-      {
-        "name": "Cilantro",
-        "amount": "¼ bunch",
-        "note": "Chopped"
-      },
-      {
-        "name": "Garlic",
-        "amount": "1-2 cloves",
-        "note": "Crushed"
+        "note": "Fresh, rib cut"
       },
       {
         "name": "Breadcrumbs",
@@ -2948,49 +2944,64 @@
         "note": ""
       },
       {
-        "name": "Baharat",
-        "amount": "¼ tbsp",
-        "note": "Or a pinch of nutmeg / allspice, or skip"
+        "name": "Onion",
+        "amount": "¾",
+        "note": "Finely chopped"
       },
       {
-        "name": "Cinnamon",
-        "amount": "¼ tsp",
+        "name": "Cilantro",
+        "amount": "¾ handful",
+        "note": "Finely chopped"
+      },
+      {
+        "name": "Parsley",
+        "amount": "¾ handful",
+        "note": "Finely chopped"
+      },
+      {
+        "name": "Garlic",
+        "amount": "2-3 cloves",
+        "note": "Crushed"
+      },
+      {
+        "name": "Olive oil",
+        "amount": "1½-2 tbsp",
         "note": ""
       },
       {
-        "name": "Salt",
-        "amount": "¼ tsp",
-        "note": ""
-      },
-      {
-        "name": "Black pepper",
-        "amount": "¼ tsp",
+        "name": "Red paprika",
+        "amount": "About 2½ tsp",
         "note": ""
       },
       {
         "name": "Turmeric",
-        "amount": "½ tsp",
+        "amount": "About 1 tsp",
         "note": ""
       },
       {
-        "name": "Sweet paprika",
-        "amount": "½ tsp",
+        "name": "Cumin",
+        "amount": "About 1 tsp",
         "note": ""
       },
       {
-        "name": "── For the vegetables ──",
-        "amount": "",
+        "name": "Baharat",
+        "amount": "About 1 tsp",
+        "note": "Or a pinch of nutmeg / allspice, or skip"
+      },
+      {
+        "name": "Cinnamon",
+        "amount": "About ½ tsp",
         "note": ""
       },
       {
-        "name": "Potato",
-        "amount": "1 medium",
-        "note": "Thinly sliced"
+        "name": "Salt",
+        "amount": "About 2½ tsp",
+        "note": ""
       },
       {
-        "name": "Eggplant",
-        "amount": "1-2",
-        "note": "Thinly sliced"
+        "name": "Black pepper",
+        "amount": "About 1 tsp",
+        "note": ""
       },
       {
         "name": "── For the sauce ──",
@@ -2998,66 +3009,89 @@
         "note": ""
       },
       {
-        "name": "Oil",
-        "amount": "2 tbsp",
+        "name": "Olive oil",
+        "amount": "About 3 tbsp",
         "note": ""
       },
       {
-        "name": "Onion",
-        "amount": "½",
-        "note": "Chopped"
-      },
-      {
-        "name": "Tomato sauce",
-        "amount": "200 ml",
-        "note": "Or paste / crushed tomatoes"
-      },
-      {
-        "name": "Water",
-        "amount": "¼ cup",
+        "name": "Salt",
+        "amount": "About 2½ tsp",
         "note": ""
+      },
+      {
+        "name": "Black pepper",
+        "amount": "About 1 tsp",
+        "note": ""
+      },
+      {
+        "name": "Sweet paprika",
+        "amount": "About 1½ tbsp",
+        "note": ""
+      },
+      {
+        "name": "Baharat",
+        "amount": "About 1 tsp",
+        "note": "Or a pinch of nutmeg / allspice, or skip"
       },
       {
         "name": "Date syrup",
         "amount": "About 2 tsp",
+        "note": "Or to taste"
+      },
+      {
+        "name": "Tomato paste",
+        "amount": "2 tbsp",
         "note": ""
       },
       {
-        "name": "Spices",
-        "amount": "To taste",
-        "note": "Salt, black pepper, sweet paprika, a little hot paprika, ras el hanout"
+        "name": "Crushed tomatoes",
+        "amount": "1 can (400 g)",
+        "note": "Or paste"
+      },
+      {
+        "name": "Boiling water",
+        "amount": "¼-½ cup",
+        "note": "Gradually, as needed"
       }
     ],
     "steps": [
       {
         "title": "The vegetables",
-        "text": "Peel and **thinly** slice 1 medium potato and 1-2 eggplants, and set aside."
+        "text": "Peel and **thinly** slice 2-3 potatoes and 1-2 eggplants."
       },
       {
         "title": "The meat mixture",
-        "text": "In a bowl, mix 500 g ground meat with ½ chopped onion, ¼ bunch parsley, ¼ bunch cilantro, 1-2 crushed garlic cloves, 2 tbsp breadcrumbs, 2 tbsp soda water, ¼ tbsp baharat, ¼ tsp cinnamon, ¼ tsp salt, ¼ tsp black pepper, ½ tsp turmeric and ½ tsp sweet paprika, **until uniform**."
+        "text": "In a bowl, mix well 500 g ground meat with 2 tbsp breadcrumbs, 2 tbsp soda water, ¾ chopped onion, ¾ handful cilantro, ¾ handful parsley, 2-3 garlic cloves, 1½-2 tbsp olive oil, about 2½ tsp paprika, about 1 tsp turmeric, about 1 tsp cumin, about 1 tsp baharat, about ½ tsp cinnamon, about 2½ tsp salt and about 1 tsp black pepper."
+      },
+      {
+        "title": "Patties",
+        "text": "Shape **flat** patties the diameter of the vegetable slices."
       },
       {
         "title": "Assembly",
-        "text": "Lay down a potato slice, spread meat on top, add an eggplant slice and more meat on it. Continue until the filling is used up."
+        "text": "Assemble each mafrum in layers: a potato slice, a patty on top, an eggplant slice on top, and so on."
+      },
+      {
+        "title": "Spiral",
+        "text": "Arrange the mafrum **snugly and steadily** in the pot, in a spiral or a circle."
       },
       {
         "title": "The sauce",
-        "text": "In the Wonder Pot, heat 2 tbsp oil and brown ½ chopped onion. Add salt, black pepper, sweet paprika, a little hot paprika and ras el hanout, then 200 ml tomato sauce, ¼ cup water and about 2 tsp date syrup. Reduce **a little over low heat**."
+        "text": "In a bowl, mix about 3 tbsp olive oil, about 2½ tsp salt, about 1 tsp black pepper, about 1½ tbsp sweet paprika, about 1 tsp baharat, about 2 tsp date syrup, 2 tbsp tomato paste, a can of crushed tomatoes and ¼-½ cup boiling water **gradually**. Pour over the mafrum."
       },
       {
-        "title": "Arranging in the pot",
-        "text": "Set **a little sauce aside**. Arrange the mafrum **snugly and steadily in a circle** in the pot, and pour the reserved sauce over them."
+        "title": "On the stove",
+        "text": "Cover with baking paper and foil on top (or a lid), and cook **20 minutes over medium-high heat**. You can skip this and go straight to the oven."
       },
       {
         "title": "Baking",
-        "text": "Cover with baking paper and foil on top, and bake at **190°C fan for about an hour**, until the potatoes are soft."
+        "text": "Bake in an oven preheated to **190°C fan for about 40-60 minutes**, until the potatoes are soft."
       },
       {
-        "title": "Resting",
-        "text": "Take out, remove the cover and leave for **about 20 minutes**, so the mafrum sets and the sauce reduces."
+        "title": "Browning and resting",
+        "text": "Remove the cover for another **10-20 minutes** to brown and reduce the sauce. Take out and let rest **about 20 minutes** outside the oven."
       }
     ],
-    "proTip": "The baking paper under the foil keeps the acidic sauce from touching the aluminum. Check the **potato** with a knife before taking it out - it sets the baking time, so extend if needed."
+    "proTip": "The short cooking on the stove heats the pot and sauce in advance, so the potatoes soften faster in the oven. Check a **potato** with a knife before removing the cover."
   }
 }
