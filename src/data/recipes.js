@@ -142,7 +142,7 @@ export const recipes = [
     id: 12,
     name: 'עוף ופתיתים בסיר אחד',
     image: '/עוף בפתיתים.jpg',
-    video: '/סירטון עוף ופתיתים.mp4',
+    video: '/עוף ופתיתים ברוטב אדום.mp4',
     tcm: {
       nature: 'חם',
       dominantFlavor: 'sweet',
@@ -155,7 +155,7 @@ export const recipes = [
       clinicalFlags: ['cold', 'deficiency'],
       caution: [],
     },
-    link: 'https://www.tiktok.com/@shahafbenbasat/video/7467896006349262087',
+    link: 'https://www.tiktok.com/@maya.bendahan/video/7384376810982673685',
     time: 80,
     difficulty: 'בינוני',
     category: 'צהריים',
