@@ -212,39 +212,44 @@
     "servings": "1 serving"
   },
   "12": {
-    "name": "One-Pot Chicken & Orzo Bake",
-    "description": "One-pan family dinner. Chicken thighs with crispy orzo in tomato sauce and warming spices.",
-    "intro": "The ultimate comfort food. Chicken thighs roasted on a bed of orzo that absorbs all the juices and becomes irresistibly crispy on top. One pan, no fuss, feeds the whole family.",
+    "name": "One-Pot Chicken & Ptitim",
+    "description": "Chicken drumsticks in a tomato and date syrup sauce, with ptitim, peas and carrots cooked in the same pot. A full meal with minimal dishes.",
+    "intro": "A complete lunch in one pot, no oven needed. The chicken simmers slowly in tomato sauce with a little date syrup, then the ptitim, peas and carrots cook in the same sauce and soak up all the flavor.",
     "ingredients": [
-      "Chicken thighs",
-      "Orzo pasta",
-      "Crushed tomatoes",
+      "Chicken drumsticks",
+      "Ptitim (Israeli couscous)",
       "Onion",
-      "Garlic",
+      "Tomato paste",
+      "Peas and carrots",
       "Paprika",
-      "Hawaij",
-      "Silan"
+      "Silan",
+      "Parsley"
     ],
     "detailedIngredients": [
       {
-        "name": "Chicken thighs",
-        "amount": "6 pieces",
-        "note": ""
-      },
-      {
-        "name": "Orzo pasta (ptitim)",
-        "amount": "2 cups",
+        "name": "Oil",
+        "amount": "2 tbsp",
         "note": ""
       },
       {
         "name": "Onion",
-        "amount": "1 large",
-        "note": "Diced"
+        "amount": "1",
+        "note": "Chopped"
       },
       {
-        "name": "Garlic",
-        "amount": "4 cloves",
-        "note": "Crushed"
+        "name": "Date syrup (silan)",
+        "amount": "2 tsp",
+        "note": ""
+      },
+      {
+        "name": "Chicken drumsticks",
+        "amount": "4-5 pieces",
+        "note": ""
+      },
+      {
+        "name": "Tomato paste",
+        "amount": "3 tbsp",
+        "note": ""
       },
       {
         "name": "Paprika",
@@ -252,55 +257,70 @@
         "note": ""
       },
       {
-        "name": "Hawaij spice",
-        "amount": "1 tsp",
+        "name": "Salt",
+        "amount": "¾ tsp",
         "note": ""
       },
       {
-        "name": "Date syrup (Silan)",
-        "amount": "1 tbsp",
+        "name": "Black pepper",
+        "amount": "¼ tsp",
         "note": ""
       },
       {
-        "name": "Chicken broth",
-        "amount": "1 tsp",
-        "note": "Powder"
+        "name": "Turmeric",
+        "amount": "¼ tsp",
+        "note": "Optional"
       },
       {
-        "name": "Olive oil",
-        "amount": "3 tbsp",
+        "name": "Boiling water",
+        "amount": "¾ cup",
+        "note": "For the chicken"
+      },
+      {
+        "name": "Ptitim (Israeli couscous)",
+        "amount": "2 cups",
         "note": ""
       },
       {
-        "name": "Fresh cilantro",
-        "amount": "Handful",
-        "note": "For garnish"
+        "name": "Frozen peas and carrots",
+        "amount": "1½ cups",
+        "note": ""
+      },
+      {
+        "name": "Boiling water",
+        "amount": "2 cups",
+        "note": "For the ptitim. Keep a little extra on hand in case it gets dry"
+      },
+      {
+        "name": "Parsley or cilantro",
+        "amount": "A little",
+        "note": "Chopped, optional"
       }
     ],
     "steps": [
       {
-        "title": "Season chicken",
-        "text": "Season chicken with salt, paprika, hawaij and a drizzle of olive oil."
+        "title": "Sauté the onion",
+        "text": "Heat 2 tbsp oil in a wide pot. Sauté 1 chopped onion until **soft and golden**. Add 2 tsp date syrup and stir."
       },
       {
-        "title": "Sear chicken",
-        "text": "Sear chicken in a hot pan skin-side down for 5 minutes until golden. Set aside."
+        "title": "Sear the chicken",
+        "text": "Add 4-5 chicken drumsticks and sear for **2-3 minutes on each side**."
       },
       {
-        "title": "Build base",
-        "text": "In same pan, sauté onion and garlic until golden. Add orzo and toast with spices and oil."
+        "title": "Simmer the chicken in the sauce",
+        "text": "Add 3 tbsp tomato paste, 1 tsp paprika, ¾ tsp salt, ¼ tsp black pepper and ¾ cup boiling water. If you have it, add ¼ tsp turmeric. Cover and cook on **low heat for 35-40 minutes**. If the sauce reduces too much, add ¼ cup boiling water."
       },
       {
-        "title": "Add liquids",
-        "text": "Add boiling water, chicken broth powder and silan. Place chicken on top."
+        "title": "Add the ptitim and vegetables",
+        "text": "Add 2 cups ptitim, 1½ cups frozen peas and carrots and 2 cups boiling water. Stir gently and arrange the chicken on top. Cover and cook on the **lowest heat for 10 minutes, without stirring**."
       },
       {
-        "title": "Bake",
-        "text": "Cover and bake at 180°C for 45 minutes until orzo is cooked and chicken is done."
+        "title": "Rest and serve",
+        "text": "Turn off the heat and leave the pot **covered for 10 minutes**. If the ptitim is still hard, add ¼ cup boiling water and leave covered for another 5 minutes. Sprinkle with a little chopped parsley or cilantro, if you have it, and serve."
       }
     ],
-    "proTip": "Coat orzo in oil and spices before adding liquid — this keeps each piece separate and flavorful.",
-    "difficulty": "Easy",
+    "proTip": "Once the ptitim is in, **don't stir and don't lift the lid**. 10 minutes on the lowest heat plus 10 minutes resting in the covered pot lets it finish cooking in the steam.",
+    "difficulty": "Medium",
     "category": "Lunch",
     "servings": "4-5 servings"
   },
