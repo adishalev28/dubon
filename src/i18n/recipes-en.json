@@ -2896,5 +2896,116 @@
       }
     ],
     "proTip": "The short cooking on the stove heats the pot and sauce in advance, so the potatoes soften faster in the oven. Check a **potato** with a knife before removing the cover."
+  },
+  "38": {
+    "name": "Chef-Style Silky Hummus",
+    "description": "Velvety hummus from canned chickpeas. The secret: a short simmer with baking soda, peeled chickpeas, roasted garlic and ice cubes.",
+    "intro": "Smooth, airy hummus from Nick's Kitchen. Even canned chickpeas turn soft and silky after a short simmer with baking soda and peeling. Half the amount is enough for two.",
+    "ingredients": [
+      "Chickpeas",
+      "Raw tahini",
+      "Lemon",
+      "Roasted garlic",
+      "Cumin",
+      "Olive oil",
+      "Pine nuts"
+    ],
+    "detailedIngredients": [
+      {
+        "name": "Canned chickpeas",
+        "amount": "2 cans",
+        "note": "About 500 g drained"
+      },
+      {
+        "name": "Baking soda",
+        "amount": "0.5 tsp",
+        "note": "For simmering the chickpeas"
+      },
+      {
+        "name": "Garlic",
+        "amount": "4 cloves",
+        "note": "Roasted until soft"
+      },
+      {
+        "name": "Raw tahini",
+        "amount": "1 cup",
+        "note": ""
+      },
+      {
+        "name": "Fresh lemon juice",
+        "amount": "80 ml",
+        "note": "About ⅓ cup"
+      },
+      {
+        "name": "Salt",
+        "amount": "0.5 tsp",
+        "note": "Adjust to taste"
+      },
+      {
+        "name": "Cumin",
+        "amount": "0.25 tsp",
+        "note": ""
+      },
+      {
+        "name": "Ice cubes",
+        "amount": "4 cubes",
+        "note": ""
+      },
+      {
+        "name": "Olive oil",
+        "amount": "2 tbsp",
+        "note": "For serving"
+      },
+      {
+        "name": "Herb oil",
+        "amount": "1 tbsp",
+        "note": "Optional, for serving"
+      },
+      {
+        "name": "Smoked paprika",
+        "amount": "0.5 tsp",
+        "note": "For serving"
+      },
+      {
+        "name": "Toasted pine nuts",
+        "amount": "2 tbsp",
+        "note": "For serving"
+      },
+      {
+        "name": "Fresh herbs",
+        "amount": "1 tbsp",
+        "note": "For serving"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Roast the garlic",
+        "text": "Wrap 4 unpeeled garlic cloves in foil with a little olive oil and roast at **200°C for about 25-30 minutes**, until soft. Peel."
+      },
+      {
+        "title": "Simmer the chickpeas",
+        "text": "Drain and rinse 2 cans of chickpeas. Place in a pot or deep pan, cover with water and add ½ tsp baking soda. Bring to a gentle simmer and cook for **20 minutes**."
+      },
+      {
+        "title": "Peel",
+        "text": "Drain the hot water. Rub the chickpeas between your fingers **under cold water** until the skins come off, and discard the skins."
+      },
+      {
+        "title": "Tahini base",
+        "text": "In a food processor, blend 1 cup raw tahini, ⅓ cup fresh lemon juice, the 4 roasted garlic cloves, ½ tsp salt and ¼ tsp cumin."
+      },
+      {
+        "title": "Blend until creamy",
+        "text": "Add the chickpeas while **still warm** and 4 ice cubes. Blend for **at least 4 minutes**, until smooth and airy. Taste and adjust salt and lemon."
+      },
+      {
+        "title": "Serve",
+        "text": "Spread on a plate and make a well. Drizzle with 2 tbsp olive oil and 1 tbsp herb oil, and top with ½ tsp smoked paprika, 2 tbsp toasted pine nuts and 1 tbsp fresh herbs."
+      }
+    ],
+    "proTip": "If the hummus is too thick, add **another ice cube or 1 tbsp cold water** at a time. Keeps in a sealed container in the fridge for **3-4 days**.",
+    "difficulty": "Easy",
+    "category": "Dips",
+    "servings": "8 servings"
   }
 }
